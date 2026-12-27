@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** أي بلد أنتج أكثر؟ وما نسبة المادة الحرة الاستخدام؟
+**Questions it answers:** Which country produced the most, and how much of it is openly reusable?
+
 ### تطبيق تحليل من فهرس التراث الثقافي الأوروبي — ملف HTML واحد يعمل بدون إنترنت
 
 ---
