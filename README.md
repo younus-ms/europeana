@@ -166,3 +166,19 @@ LOG.md                     project log
 - Numbers use Latin digits in both languages so they paste into Excel cleanly.
 - “Download CSV” writes UTF-8 with a BOM so Arabic opens correctly in Excel.
 - Self-test: open the file with `?selftest=1` appended and it walks every screen, control and analysis in both languages, then writes the result into the page.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/app/Europeana.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/app/Europeana.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
