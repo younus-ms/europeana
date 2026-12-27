@@ -1,0 +1,1627 @@
+[
+ {
+  "tag": "global",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&facet=COUNTRY&facet=TYPE&facet=PROVIDER&facet=DATA_PROVIDER&facet=RIGHTS&facet=LANGUAGE&facet=YEAR&facet=REUSABILITY&facet=THUMBNAIL&facet=MEDIA&facet=MIME_TYPE",
+  "total": 63615380
+ },
+ {
+  "tag": "total",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A",
+  "total": 63615380
+ },
+ {
+  "tag": "dated_range",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B0000%20TO%202099%5D",
+  "total": 14678276
+ },
+ {
+  "tag": "no_year",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A%20NOT%20YEAR%3A%2A",
+  "total": 48713207
+ },
+ {
+  "tag": "gdec_1400",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1400%20TO%201409%5D",
+  "total": 13760
+ },
+ {
+  "tag": "gdec_1410",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1410%20TO%201419%5D",
+  "total": 3265
+ },
+ {
+  "tag": "gdec_1420",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1420%20TO%201429%5D",
+  "total": 3914
+ },
+ {
+  "tag": "gdec_1430",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1430%20TO%201439%5D",
+  "total": 2320
+ },
+ {
+  "tag": "gdec_1440",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1440%20TO%201449%5D",
+  "total": 1773
+ },
+ {
+  "tag": "gdec_1450",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1450%20TO%201459%5D",
+  "total": 6297
+ },
+ {
+  "tag": "gdec_1460",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1460%20TO%201469%5D",
+  "total": 4258
+ },
+ {
+  "tag": "gdec_1470",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1470%20TO%201479%5D",
+  "total": 8006
+ },
+ {
+  "tag": "gdec_1480",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1480%20TO%201489%5D",
+  "total": 9926
+ },
+ {
+  "tag": "gdec_1490",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1490%20TO%201499%5D",
+  "total": 14919
+ },
+ {
+  "tag": "gdec_1500",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1500%20TO%201509%5D",
+  "total": 38988
+ },
+ {
+  "tag": "gdec_1510",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1510%20TO%201519%5D",
+  "total": 23512
+ },
+ {
+  "tag": "gdec_1520",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1520%20TO%201529%5D",
+  "total": 30717
+ },
+ {
+  "tag": "gdec_1530",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1530%20TO%201539%5D",
+  "total": 27568
+ },
+ {
+  "tag": "gdec_1540",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1540%20TO%201549%5D",
+  "total": 36255
+ },
+ {
+  "tag": "gdec_1550",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1550%20TO%201559%5D",
+  "total": 49974
+ },
+ {
+  "tag": "gdec_1560",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1560%20TO%201569%5D",
+  "total": 44768
+ },
+ {
+  "tag": "gdec_1570",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1570%20TO%201579%5D",
+  "total": 45810
+ },
+ {
+  "tag": "gdec_1580",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1580%20TO%201589%5D",
+  "total": 55151
+ },
+ {
+  "tag": "gdec_1590",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1590%20TO%201599%5D",
+  "total": 54271
+ },
+ {
+  "tag": "gdec_1600",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1600%20TO%201609%5D",
+  "total": 75888
+ },
+ {
+  "tag": "gdec_1610",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1610%20TO%201619%5D",
+  "total": 61763
+ },
+ {
+  "tag": "gdec_1620",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1620%20TO%201629%5D",
+  "total": 57992
+ },
+ {
+  "tag": "gdec_1630",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1630%20TO%201639%5D",
+  "total": 43650
+ },
+ {
+  "tag": "gdec_1640",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1640%20TO%201649%5D",
+  "total": 55904
+ },
+ {
+  "tag": "gdec_1650",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1650%20TO%201659%5D",
+  "total": 65165
+ },
+ {
+  "tag": "gdec_1660",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1660%20TO%201669%5D",
+  "total": 73050
+ },
+ {
+  "tag": "gdec_1670",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1670%20TO%201679%5D",
+  "total": 73517
+ },
+ {
+  "tag": "gdec_1680",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1680%20TO%201689%5D",
+  "total": 82567
+ },
+ {
+  "tag": "gdec_1690",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1690%20TO%201699%5D",
+  "total": 82270
+ },
+ {
+  "tag": "gdec_1700",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1700%20TO%201709%5D",
+  "total": 98740
+ },
+ {
+  "tag": "gdec_1710",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1710%20TO%201719%5D",
+  "total": 90330
+ },
+ {
+  "tag": "gdec_1720",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1720%20TO%201729%5D",
+  "total": 102740
+ },
+ {
+  "tag": "gdec_1730",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1730%20TO%201739%5D",
+  "total": 108799
+ },
+ {
+  "tag": "gdec_1740",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1740%20TO%201749%5D",
+  "total": 116330
+ },
+ {
+  "tag": "gdec_1750",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1750%20TO%201759%5D",
+  "total": 139436
+ },
+ {
+  "tag": "gdec_1760",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1760%20TO%201769%5D",
+  "total": 120849
+ },
+ {
+  "tag": "gdec_1770",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1770%20TO%201779%5D",
+  "total": 139673
+ },
+ {
+  "tag": "gdec_1780",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1780%20TO%201789%5D",
+  "total": 184974
+ },
+ {
+  "tag": "gdec_1790",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1790%20TO%201799%5D",
+  "total": 187113
+ },
+ {
+  "tag": "gdec_1800",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1800%20TO%201809%5D",
+  "total": 184569
+ },
+ {
+  "tag": "gdec_1810",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1810%20TO%201819%5D",
+  "total": 179118
+ },
+ {
+  "tag": "gdec_1820",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1820%20TO%201829%5D",
+  "total": 254452
+ },
+ {
+  "tag": "gdec_1830",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1830%20TO%201839%5D",
+  "total": 304938
+ },
+ {
+  "tag": "gdec_1840",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1840%20TO%201849%5D",
+  "total": 387758
+ },
+ {
+  "tag": "gdec_1850",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1850%20TO%201859%5D",
+  "total": 451107
+ },
+ {
+  "tag": "gdec_1860",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1860%20TO%201869%5D",
+  "total": 505888
+ },
+ {
+  "tag": "gdec_1870",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1870%20TO%201879%5D",
+  "total": 533741
+ },
+ {
+  "tag": "gdec_1880",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1880%20TO%201889%5D",
+  "total": 583093
+ },
+ {
+  "tag": "gdec_1890",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1890%20TO%201899%5D",
+  "total": 631134
+ },
+ {
+  "tag": "gdec_1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 733483
+ },
+ {
+  "tag": "gdec_1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 866271
+ },
+ {
+  "tag": "gdec_1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 798087
+ },
+ {
+  "tag": "gdec_1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 833606
+ },
+ {
+  "tag": "gdec_1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 412436
+ },
+ {
+  "tag": "gdec_1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 548262
+ },
+ {
+  "tag": "gdec_1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 625647
+ },
+ {
+  "tag": "gdec_1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 751890
+ },
+ {
+  "tag": "gdec_1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 622754
+ },
+ {
+  "tag": "gdec_1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 417098
+ },
+ {
+  "tag": "gdec_2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 774345
+ },
+ {
+  "tag": "gdec_2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 833894
+ },
+ {
+  "tag": "gdec_2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 86071
+ },
+ {
+  "tag": "cty_Netherlands",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&facet=TYPE&facet=RIGHTS&facet=REUSABILITY&facet=DATA_PROVIDER&facet=LANGUAGE",
+  "total": 10151575
+ },
+ {
+  "tag": "cty_Netherlands_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 26002
+ },
+ {
+  "tag": "cty_Netherlands_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 26285
+ },
+ {
+  "tag": "cty_Netherlands_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 31447
+ },
+ {
+  "tag": "cty_Netherlands_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 39053
+ },
+ {
+  "tag": "cty_Netherlands_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 36236
+ },
+ {
+  "tag": "cty_Netherlands_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 36254
+ },
+ {
+  "tag": "cty_Netherlands_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 46525
+ },
+ {
+  "tag": "cty_Netherlands_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 65362
+ },
+ {
+  "tag": "cty_Netherlands_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 77833
+ },
+ {
+  "tag": "cty_Netherlands_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 30492
+ },
+ {
+  "tag": "cty_Netherlands_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 28302
+ },
+ {
+  "tag": "cty_Netherlands_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 10119
+ },
+ {
+  "tag": "cty_Netherlands_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 432
+ },
+ {
+  "tag": "cty_Germany",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&facet=TYPE&facet=RIGHTS&facet=REUSABILITY&facet=DATA_PROVIDER&facet=LANGUAGE",
+  "total": 8946641
+ },
+ {
+  "tag": "cty_Germany_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 84290
+ },
+ {
+  "tag": "cty_Germany_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 90652
+ },
+ {
+  "tag": "cty_Germany_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 76269
+ },
+ {
+  "tag": "cty_Germany_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 52915
+ },
+ {
+  "tag": "cty_Germany_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 25527
+ },
+ {
+  "tag": "cty_Germany_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 43691
+ },
+ {
+  "tag": "cty_Germany_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 45570
+ },
+ {
+  "tag": "cty_Germany_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 50616
+ },
+ {
+  "tag": "cty_Germany_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 55869
+ },
+ {
+  "tag": "cty_Germany_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 41861
+ },
+ {
+  "tag": "cty_Germany_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 55820
+ },
+ {
+  "tag": "cty_Germany_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 93158
+ },
+ {
+  "tag": "cty_Germany_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 1562
+ },
+ {
+  "tag": "cty_France",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&facet=TYPE&facet=RIGHTS&facet=REUSABILITY&facet=DATA_PROVIDER&facet=LANGUAGE",
+  "total": 4724898
+ },
+ {
+  "tag": "cty_France_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 68103
+ },
+ {
+  "tag": "cty_France_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 100506
+ },
+ {
+  "tag": "cty_France_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 81623
+ },
+ {
+  "tag": "cty_France_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 41879
+ },
+ {
+  "tag": "cty_France_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 16151
+ },
+ {
+  "tag": "cty_France_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 40242
+ },
+ {
+  "tag": "cty_France_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 36676
+ },
+ {
+  "tag": "cty_France_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 11612
+ },
+ {
+  "tag": "cty_France_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 8462
+ },
+ {
+  "tag": "cty_France_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 7519
+ },
+ {
+  "tag": "cty_France_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 8176
+ },
+ {
+  "tag": "cty_France_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 13680
+ },
+ {
+  "tag": "cty_France_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 1312
+ },
+ {
+  "tag": "cty_United_Kingdom",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&facet=TYPE&facet=RIGHTS&facet=REUSABILITY&facet=DATA_PROVIDER&facet=LANGUAGE",
+  "total": 5660269
+ },
+ {
+  "tag": "cty_United_Kingdom_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 118246
+ },
+ {
+  "tag": "cty_United_Kingdom_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 78787
+ },
+ {
+  "tag": "cty_United_Kingdom_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 75521
+ },
+ {
+  "tag": "cty_United_Kingdom_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 87589
+ },
+ {
+  "tag": "cty_United_Kingdom_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 50765
+ },
+ {
+  "tag": "cty_United_Kingdom_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 78682
+ },
+ {
+  "tag": "cty_United_Kingdom_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 70295
+ },
+ {
+  "tag": "cty_United_Kingdom_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 60334
+ },
+ {
+  "tag": "cty_United_Kingdom_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 34341
+ },
+ {
+  "tag": "cty_United_Kingdom_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 19084
+ },
+ {
+  "tag": "cty_United_Kingdom_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 21089
+ },
+ {
+  "tag": "cty_United_Kingdom_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 9744
+ },
+ {
+  "tag": "cty_United_Kingdom_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 4851
+ },
+ {
+  "tag": "cty_Italy",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&facet=TYPE&facet=RIGHTS&facet=REUSABILITY&facet=DATA_PROVIDER&facet=LANGUAGE",
+  "total": 1886011
+ },
+ {
+  "tag": "cty_Italy_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 15265
+ },
+ {
+  "tag": "cty_Italy_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 51856
+ },
+ {
+  "tag": "cty_Italy_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 22796
+ },
+ {
+  "tag": "cty_Italy_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 15225
+ },
+ {
+  "tag": "cty_Italy_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 20358
+ },
+ {
+  "tag": "cty_Italy_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 53999
+ },
+ {
+  "tag": "cty_Italy_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 74521
+ },
+ {
+  "tag": "cty_Italy_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 54430
+ },
+ {
+  "tag": "cty_Italy_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 32963
+ },
+ {
+  "tag": "cty_Italy_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 36504
+ },
+ {
+  "tag": "cty_Italy_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 32132
+ },
+ {
+  "tag": "cty_Italy_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 11368
+ },
+ {
+  "tag": "cty_Italy_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 496
+ },
+ {
+  "tag": "cty_Spain",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&facet=TYPE&facet=RIGHTS&facet=REUSABILITY&facet=DATA_PROVIDER&facet=LANGUAGE",
+  "total": 6634834
+ },
+ {
+  "tag": "cty_Spain_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 98293
+ },
+ {
+  "tag": "cty_Spain_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 107181
+ },
+ {
+  "tag": "cty_Spain_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 91628
+ },
+ {
+  "tag": "cty_Spain_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 67832
+ },
+ {
+  "tag": "cty_Spain_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 27604
+ },
+ {
+  "tag": "cty_Spain_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 24211
+ },
+ {
+  "tag": "cty_Spain_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 21688
+ },
+ {
+  "tag": "cty_Spain_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 24841
+ },
+ {
+  "tag": "cty_Spain_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 32340
+ },
+ {
+  "tag": "cty_Spain_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 50149
+ },
+ {
+  "tag": "cty_Spain_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 71699
+ },
+ {
+  "tag": "cty_Spain_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 186587
+ },
+ {
+  "tag": "cty_Spain_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 16233
+ },
+ {
+  "tag": "cty_Poland",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&facet=TYPE&facet=RIGHTS&facet=REUSABILITY&facet=DATA_PROVIDER&facet=LANGUAGE",
+  "total": 3783073
+ },
+ {
+  "tag": "cty_Poland_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 132159
+ },
+ {
+  "tag": "cty_Poland_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 144061
+ },
+ {
+  "tag": "cty_Poland_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 158748
+ },
+ {
+  "tag": "cty_Poland_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 187007
+ },
+ {
+  "tag": "cty_Poland_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 45359
+ },
+ {
+  "tag": "cty_Poland_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 34333
+ },
+ {
+  "tag": "cty_Poland_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 51088
+ },
+ {
+  "tag": "cty_Poland_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 65996
+ },
+ {
+  "tag": "cty_Poland_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 58594
+ },
+ {
+  "tag": "cty_Poland_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 40500
+ },
+ {
+  "tag": "cty_Poland_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 48561
+ },
+ {
+  "tag": "cty_Poland_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 84219
+ },
+ {
+  "tag": "cty_Poland_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 8770
+ },
+ {
+  "tag": "cty_Sweden",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&facet=TYPE&facet=RIGHTS&facet=REUSABILITY&facet=DATA_PROVIDER&facet=LANGUAGE",
+  "total": 6109234
+ },
+ {
+  "tag": "cty_Sweden_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 21806
+ },
+ {
+  "tag": "cty_Sweden_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 21167
+ },
+ {
+  "tag": "cty_Sweden_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 35634
+ },
+ {
+  "tag": "cty_Sweden_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 40078
+ },
+ {
+  "tag": "cty_Sweden_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 32806
+ },
+ {
+  "tag": "cty_Sweden_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 46988
+ },
+ {
+  "tag": "cty_Sweden_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 39610
+ },
+ {
+  "tag": "cty_Sweden_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 44308
+ },
+ {
+  "tag": "cty_Sweden_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 32432
+ },
+ {
+  "tag": "cty_Sweden_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 23621
+ },
+ {
+  "tag": "cty_Sweden_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 90587
+ },
+ {
+  "tag": "cty_Sweden_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 75885
+ },
+ {
+  "tag": "cty_Sweden_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 523
+ },
+ {
+  "tag": "sub_Egypt",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&facet=TYPE&facet=COUNTRY&facet=DATA_PROVIDER&facet=LANGUAGE&facet=RIGHTS&facet=REUSABILITY&facet=PROVIDER",
+  "total": 119481
+ },
+ {
+  "tag": "sub_Egypt_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 312
+ },
+ {
+  "tag": "sub_Egypt_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 278
+ },
+ {
+  "tag": "sub_Egypt_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 1239
+ },
+ {
+  "tag": "sub_Egypt_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 837
+ },
+ {
+  "tag": "sub_Egypt_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 91
+ },
+ {
+  "tag": "sub_Egypt_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 276
+ },
+ {
+  "tag": "sub_Egypt_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 295
+ },
+ {
+  "tag": "sub_Egypt_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 1771
+ },
+ {
+  "tag": "sub_Egypt_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 575
+ },
+ {
+  "tag": "sub_Egypt_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 255
+ },
+ {
+  "tag": "sub_Egypt_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 154
+ },
+ {
+  "tag": "sub_Egypt_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 90
+ },
+ {
+  "tag": "sub_Egypt_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 15
+ },
+ {
+  "tag": "sub_Egypt_n",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt",
+  "total": 119481
+ },
+ {
+  "tag": "sub_Saudi_Arabia",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&facet=TYPE&facet=COUNTRY&facet=DATA_PROVIDER&facet=LANGUAGE&facet=RIGHTS&facet=REUSABILITY&facet=PROVIDER",
+  "total": 11584
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 29
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 22
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 88
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 52
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 29
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 25
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 26
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 76
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 56
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 14
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 6
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 7
+ },
+ {
+  "tag": "sub_Saudi_Arabia_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 0
+ },
+ {
+  "tag": "sub_Saudi_Arabia_n",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Saudi%20Arabia%22",
+  "total": 11584
+ },
+ {
+  "tag": "sub_Morocco",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&facet=TYPE&facet=COUNTRY&facet=DATA_PROVIDER&facet=LANGUAGE&facet=RIGHTS&facet=REUSABILITY&facet=PROVIDER",
+  "total": 32563
+ },
+ {
+  "tag": "sub_Morocco_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 247
+ },
+ {
+  "tag": "sub_Morocco_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 393
+ },
+ {
+  "tag": "sub_Morocco_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 708
+ },
+ {
+  "tag": "sub_Morocco_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 1377
+ },
+ {
+  "tag": "sub_Morocco_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 223
+ },
+ {
+  "tag": "sub_Morocco_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 325
+ },
+ {
+  "tag": "sub_Morocco_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 76
+ },
+ {
+  "tag": "sub_Morocco_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 135
+ },
+ {
+  "tag": "sub_Morocco_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 117
+ },
+ {
+  "tag": "sub_Morocco_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 139
+ },
+ {
+  "tag": "sub_Morocco_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 237
+ },
+ {
+  "tag": "sub_Morocco_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 302
+ },
+ {
+  "tag": "sub_Morocco_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 5
+ },
+ {
+  "tag": "sub_Morocco_n",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AMorocco",
+  "total": 32563
+ },
+ {
+  "tag": "sub_Jordan",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&facet=TYPE&facet=COUNTRY&facet=DATA_PROVIDER&facet=LANGUAGE&facet=RIGHTS&facet=REUSABILITY&facet=PROVIDER",
+  "total": 9221
+ },
+ {
+  "tag": "sub_Jordan_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 3
+ },
+ {
+  "tag": "sub_Jordan_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 18
+ },
+ {
+  "tag": "sub_Jordan_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 103
+ },
+ {
+  "tag": "sub_Jordan_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 53
+ },
+ {
+  "tag": "sub_Jordan_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 76
+ },
+ {
+  "tag": "sub_Jordan_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 826
+ },
+ {
+  "tag": "sub_Jordan_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 187
+ },
+ {
+  "tag": "sub_Jordan_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 61
+ },
+ {
+  "tag": "sub_Jordan_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 19
+ },
+ {
+  "tag": "sub_Jordan_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 47
+ },
+ {
+  "tag": "sub_Jordan_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 26
+ },
+ {
+  "tag": "sub_Jordan_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 12
+ },
+ {
+  "tag": "sub_Jordan_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 1
+ },
+ {
+  "tag": "sub_Jordan_n",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AJordan",
+  "total": 9221
+ },
+ {
+  "tag": "sub_Turkey",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&facet=TYPE&facet=COUNTRY&facet=DATA_PROVIDER&facet=LANGUAGE&facet=RIGHTS&facet=REUSABILITY&facet=PROVIDER",
+  "total": 123812
+ },
+ {
+  "tag": "sub_Turkey_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 269
+ },
+ {
+  "tag": "sub_Turkey_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 739
+ },
+ {
+  "tag": "sub_Turkey_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 754
+ },
+ {
+  "tag": "sub_Turkey_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 573
+ },
+ {
+  "tag": "sub_Turkey_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 127
+ },
+ {
+  "tag": "sub_Turkey_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 562
+ },
+ {
+  "tag": "sub_Turkey_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 512
+ },
+ {
+  "tag": "sub_Turkey_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 301
+ },
+ {
+  "tag": "sub_Turkey_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 135
+ },
+ {
+  "tag": "sub_Turkey_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 2933
+ },
+ {
+  "tag": "sub_Turkey_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 150
+ },
+ {
+  "tag": "sub_Turkey_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 836
+ },
+ {
+  "tag": "sub_Turkey_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 120
+ },
+ {
+  "tag": "sub_Turkey_n",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATurkey",
+  "total": 123812
+ },
+ {
+  "tag": "sub_South_Africa",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&facet=TYPE&facet=COUNTRY&facet=DATA_PROVIDER&facet=LANGUAGE&facet=RIGHTS&facet=REUSABILITY&facet=PROVIDER",
+  "total": 142301
+ },
+ {
+  "tag": "sub_South_Africa_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 456
+ },
+ {
+  "tag": "sub_South_Africa_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 255
+ },
+ {
+  "tag": "sub_South_Africa_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 451
+ },
+ {
+  "tag": "sub_South_Africa_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 780
+ },
+ {
+  "tag": "sub_South_Africa_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 97
+ },
+ {
+  "tag": "sub_South_Africa_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 362
+ },
+ {
+  "tag": "sub_South_Africa_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 490
+ },
+ {
+  "tag": "sub_South_Africa_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 386
+ },
+ {
+  "tag": "sub_South_Africa_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 352
+ },
+ {
+  "tag": "sub_South_Africa_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 83
+ },
+ {
+  "tag": "sub_South_Africa_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 39
+ },
+ {
+  "tag": "sub_South_Africa_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 46
+ },
+ {
+  "tag": "sub_South_Africa_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 4
+ },
+ {
+  "tag": "sub_South_Africa_n",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22South%20Africa%22",
+  "total": 142301
+ },
+ {
+  "tag": "sub_Greece",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&facet=TYPE&facet=COUNTRY&facet=DATA_PROVIDER&facet=LANGUAGE&facet=RIGHTS&facet=REUSABILITY&facet=PROVIDER",
+  "total": 408278
+ },
+ {
+  "tag": "sub_Greece_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 2615
+ },
+ {
+  "tag": "sub_Greece_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 3002
+ },
+ {
+  "tag": "sub_Greece_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 3623
+ },
+ {
+  "tag": "sub_Greece_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 9013
+ },
+ {
+  "tag": "sub_Greece_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 5207
+ },
+ {
+  "tag": "sub_Greece_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 7416
+ },
+ {
+  "tag": "sub_Greece_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 14988
+ },
+ {
+  "tag": "sub_Greece_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 11204
+ },
+ {
+  "tag": "sub_Greece_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 8301
+ },
+ {
+  "tag": "sub_Greece_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 8737
+ },
+ {
+  "tag": "sub_Greece_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 5645
+ },
+ {
+  "tag": "sub_Greece_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 9478
+ },
+ {
+  "tag": "sub_Greece_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 289
+ },
+ {
+  "tag": "sub_Greece_n",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AGreece",
+  "total": 408278
+ },
+ {
+  "tag": "sub_Tunisia",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&facet=TYPE&facet=COUNTRY&facet=DATA_PROVIDER&facet=LANGUAGE&facet=RIGHTS&facet=REUSABILITY&facet=PROVIDER",
+  "total": 14124
+ },
+ {
+  "tag": "sub_Tunisia_d1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 163
+ },
+ {
+  "tag": "sub_Tunisia_d1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 49
+ },
+ {
+  "tag": "sub_Tunisia_d1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 105
+ },
+ {
+  "tag": "sub_Tunisia_d1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 16
+ },
+ {
+  "tag": "sub_Tunisia_d1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 5
+ },
+ {
+  "tag": "sub_Tunisia_d1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 39
+ },
+ {
+  "tag": "sub_Tunisia_d1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 117
+ },
+ {
+  "tag": "sub_Tunisia_d1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 105
+ },
+ {
+  "tag": "sub_Tunisia_d1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 7
+ },
+ {
+  "tag": "sub_Tunisia_d1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 7
+ },
+ {
+  "tag": "sub_Tunisia_d2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 54
+ },
+ {
+  "tag": "sub_Tunisia_d2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 43
+ },
+ {
+  "tag": "sub_Tunisia_d2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 0
+ },
+ {
+  "tag": "sub_Tunisia_n",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ATunisia",
+  "total": 14124
+ },
+ {
+  "tag": "eg_where",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt",
+  "total": 119481
+ },
+ {
+  "tag": "eg_what",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=what%3AEgypt",
+  "total": 31154
+ },
+ {
+  "tag": "eg_subject",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=subject%3AEgypt",
+  "total": 64969
+ },
+ {
+  "tag": "eg_title",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=title%3AEgypt",
+  "total": 22641
+ },
+ {
+  "tag": "eg_any",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=Egypt",
+  "total": 161880
+ },
+ {
+  "tag": "eg_ancient",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%22Ancient%20Egypt%22",
+  "total": 3175
+ },
+ {
+  "tag": "eg_ancient_where",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3A%22Ancient%20Egypt%22",
+  "total": 1190
+ },
+ {
+  "tag": "eg_cairo",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ACairo",
+  "total": 7761
+ },
+ {
+  "tag": "eg_alex",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AAlexandria",
+  "total": 4562
+ },
+ {
+  "tag": "eg_nile",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3ANile",
+  "total": 2936
+ },
+ {
+  "tag": "eg_egyptology",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=egyptology",
+  "total": 1741
+ },
+ {
+  "tag": "eg_pyramids",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=pyramids",
+  "total": 1160
+ },
+ {
+  "tag": "eg_where_f",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&facet=TYPE",
+  "total": 119481
+ },
+ {
+  "tag": "eg_where_r",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&facet=RIGHTS&facet=REUSABILITY",
+  "total": 119481
+ },
+ {
+  "tag": "eg_where_r",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&facet=RIGHTS&facet=REUSABILITY",
+  "total": 119481
+ },
+ {
+  "tag": "eg_where_m",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&facet=MEDIA&facet=THUMBNAIL",
+  "total": 119481
+ },
+ {
+  "tag": "eg_where_IMAGE",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=TYPE%3AIMAGE",
+  "total": 115694
+ },
+ {
+  "tag": "eg_where_TEXT",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=TYPE%3ATEXT",
+  "total": 3270
+ },
+ {
+  "tag": "eg_where_SOUND",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=TYPE%3ASOUND",
+  "total": 117
+ },
+ {
+  "tag": "eg_where_VIDEO",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=TYPE%3AVIDEO",
+  "total": 343
+ },
+ {
+  "tag": "eg_where_3D",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=where%3AEgypt&qf=TYPE%3A3D",
+  "total": 57
+ },
+ {
+  "tag": "type_IMAGE",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&facet=RIGHTS&facet=REUSABILITY&facet=MEDIA&facet=THUMBNAIL&facet=LANGUAGE",
+  "total": 37099042
+ },
+ {
+  "tag": "type_TEXT",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&facet=RIGHTS&facet=REUSABILITY&facet=MEDIA&facet=THUMBNAIL&facet=LANGUAGE",
+  "total": 24868836
+ },
+ {
+  "tag": "type_SOUND",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&facet=RIGHTS&facet=REUSABILITY&facet=MEDIA&facet=THUMBNAIL&facet=LANGUAGE",
+  "total": 1244629
+ },
+ {
+  "tag": "type_VIDEO",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&facet=RIGHTS&facet=REUSABILITY&facet=MEDIA&facet=THUMBNAIL&facet=LANGUAGE",
+  "total": 389169
+ },
+ {
+  "tag": "type_3D",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&facet=RIGHTS&facet=REUSABILITY&facet=MEDIA&facet=THUMBNAIL&facet=LANGUAGE",
+  "total": 13704
+ }
+]

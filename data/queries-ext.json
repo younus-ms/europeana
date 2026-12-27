@@ -1,0 +1,627 @@
+[
+ {
+  "tag": "all_Netherlands",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&facet=TYPE&facet=REUSABILITY",
+  "total": 10151575
+ },
+ {
+  "tag": "all_Germany",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&facet=TYPE&facet=REUSABILITY",
+  "total": 8946641
+ },
+ {
+  "tag": "all_Spain",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&facet=TYPE&facet=REUSABILITY",
+  "total": 6634834
+ },
+ {
+  "tag": "all_Sweden",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&facet=TYPE&facet=REUSABILITY",
+  "total": 6109234
+ },
+ {
+  "tag": "all_United_Kingdom",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&facet=TYPE&facet=REUSABILITY",
+  "total": 5660269
+ },
+ {
+  "tag": "all_France",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&facet=TYPE&facet=REUSABILITY",
+  "total": 4724898
+ },
+ {
+  "tag": "all_Poland",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&facet=TYPE&facet=REUSABILITY",
+  "total": 3783073
+ },
+ {
+  "tag": "all_Belgium",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Belgium%22&facet=TYPE&facet=REUSABILITY",
+  "total": 2353172
+ },
+ {
+  "tag": "all_Austria",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Austria%22&facet=TYPE&facet=REUSABILITY",
+  "total": 2253724
+ },
+ {
+  "tag": "all_Italy",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&facet=TYPE&facet=REUSABILITY",
+  "total": 1886011
+ },
+ {
+  "tag": "all_Czech_Republic",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Czech%20Republic%22&facet=TYPE&facet=REUSABILITY",
+  "total": 1657323
+ },
+ {
+  "tag": "all_Finland",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Finland%22&facet=TYPE&facet=REUSABILITY",
+  "total": 1338411
+ },
+ {
+  "tag": "all_Hungary",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Hungary%22&facet=TYPE&facet=REUSABILITY",
+  "total": 1054839
+ },
+ {
+  "tag": "all_Estonia",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Estonia%22&facet=TYPE&facet=REUSABILITY",
+  "total": 894418
+ },
+ {
+  "tag": "all_Greece",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Greece%22&facet=TYPE&facet=REUSABILITY",
+  "total": 852291
+ },
+ {
+  "tag": "all_Lithuania",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Lithuania%22&facet=TYPE&facet=REUSABILITY",
+  "total": 850495
+ },
+ {
+  "tag": "all_Denmark",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Denmark%22&facet=TYPE&facet=REUSABILITY",
+  "total": 653322
+ },
+ {
+  "tag": "all_Romania",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Romania%22&facet=TYPE&facet=REUSABILITY",
+  "total": 532437
+ },
+ {
+  "tag": "all_Norway",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Norway%22&facet=TYPE&facet=REUSABILITY",
+  "total": 530321
+ },
+ {
+  "tag": "all_Slovenia",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Slovenia%22&facet=TYPE&facet=REUSABILITY",
+  "total": 477221
+ },
+ {
+  "tag": "all_Israel",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Israel%22&facet=TYPE&facet=REUSABILITY",
+  "total": 399188
+ },
+ {
+  "tag": "all_United_States_of_America",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20States%20of%20America%22&facet=TYPE&facet=REUSABILITY",
+  "total": 335200
+ },
+ {
+  "tag": "all_Europe",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Europe%22&facet=TYPE&facet=REUSABILITY",
+  "total": 324875
+ },
+ {
+  "tag": "all_Bulgaria",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Bulgaria%22&facet=TYPE&facet=REUSABILITY",
+  "total": 201623
+ },
+ {
+  "tag": "all_Croatia",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Croatia%22&facet=TYPE&facet=REUSABILITY",
+  "total": 189876
+ },
+ {
+  "tag": "all_Portugal",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Portugal%22&facet=TYPE&facet=REUSABILITY",
+  "total": 139858
+ },
+ {
+  "tag": "all_Switzerland",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Switzerland%22&facet=TYPE&facet=REUSABILITY",
+  "total": 136867
+ },
+ {
+  "tag": "all_Latvia",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Latvia%22&facet=TYPE&facet=REUSABILITY",
+  "total": 115891
+ },
+ {
+  "tag": "all_Ireland",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Ireland%22&facet=TYPE&facet=REUSABILITY",
+  "total": 110741
+ },
+ {
+  "tag": "all_Serbia",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Serbia%22&facet=TYPE&facet=REUSABILITY",
+  "total": 83717
+ },
+ {
+  "tag": "all_Luxembourg",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Luxembourg%22&facet=TYPE&facet=REUSABILITY",
+  "total": 72256
+ },
+ {
+  "tag": "all_Malta",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Malta%22&facet=TYPE&facet=REUSABILITY",
+  "total": 54161
+ },
+ {
+  "tag": "all_Slovakia",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Slovakia%22&facet=TYPE&facet=REUSABILITY",
+  "total": 42835
+ },
+ {
+  "tag": "all_Cyprus",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Cyprus%22&facet=TYPE&facet=REUSABILITY",
+  "total": 28034
+ },
+ {
+  "tag": "all_Russia",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Russia%22&facet=TYPE&facet=REUSABILITY",
+  "total": 14428
+ },
+ {
+  "tag": "all_Iceland",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Iceland%22&facet=TYPE&facet=REUSABILITY",
+  "total": 5572
+ },
+ {
+  "tag": "all_Ukraine",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Ukraine%22&facet=TYPE&facet=REUSABILITY",
+  "total": 5486
+ },
+ {
+  "tag": "all_Moldova",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Moldova%22&facet=TYPE&facet=REUSABILITY",
+  "total": 4300
+ },
+ {
+  "tag": "all_Turkey",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Turkey%22&facet=TYPE&facet=REUSABILITY",
+  "total": 2931
+ },
+ {
+  "tag": "all_Belarus",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Belarus%22&facet=TYPE&facet=REUSABILITY",
+  "total": 1728
+ },
+ {
+  "tag": "all_Albania",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Albania%22&facet=TYPE&facet=REUSABILITY",
+  "total": 1024
+ },
+ {
+  "tag": "all_North_Macedonia",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22North%20Macedonia%22&facet=TYPE&facet=REUSABILITY",
+  "total": 103
+ },
+ {
+  "tag": "all_Montenegro",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Montenegro%22&facet=TYPE&facet=REUSABILITY",
+  "total": 84
+ },
+ {
+  "tag": "all_Georgia",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Georgia%22&facet=TYPE&facet=REUSABILITY",
+  "total": 34
+ },
+ {
+  "tag": "all_Bosnia_and_Herzegovina",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Bosnia%20and%20Herzegovina%22&facet=TYPE&facet=REUSABILITY",
+  "total": 31
+ },
+ {
+  "tag": "all_Azerbaijan",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Azerbaijan%22&facet=TYPE&facet=REUSABILITY",
+  "total": 27
+ },
+ {
+  "tag": "all_Australia",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Australia%22&facet=TYPE&facet=REUSABILITY",
+  "total": 1
+ },
+ {
+  "tag": "prov_Netherlands",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Netherlands%22&facet=PROVIDER",
+  "total": 10151575
+ },
+ {
+  "tag": "prov_Germany",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Germany%22&facet=PROVIDER",
+  "total": 8946641
+ },
+ {
+  "tag": "prov_France",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22France%22&facet=PROVIDER",
+  "total": 4724898
+ },
+ {
+  "tag": "prov_United_Kingdom",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22&facet=PROVIDER",
+  "total": 5660269
+ },
+ {
+  "tag": "prov_Italy",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Italy%22&facet=PROVIDER",
+  "total": 1886011
+ },
+ {
+  "tag": "prov_Spain",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Spain%22&facet=PROVIDER",
+  "total": 6634834
+ },
+ {
+  "tag": "prov_Poland",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Poland%22&facet=PROVIDER",
+  "total": 3783073
+ },
+ {
+  "tag": "prov_Sweden",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=COUNTRY%3A%22Sweden%22&facet=PROVIDER",
+  "total": 6109234
+ },
+ {
+  "tag": "tc_IMAGE",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&facet=COUNTRY",
+  "total": 37099042
+ },
+ {
+  "tag": "tc_TEXT",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&facet=COUNTRY",
+  "total": 24868836
+ },
+ {
+  "tag": "tc_SOUND",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&facet=COUNTRY",
+  "total": 1244629
+ },
+ {
+  "tag": "tc_VIDEO",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&facet=COUNTRY",
+  "total": 389169
+ },
+ {
+  "tag": "tc_3D",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&facet=COUNTRY",
+  "total": 13704
+ },
+ {
+  "tag": "tdec_IMAGE_1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 245355
+ },
+ {
+  "tag": "tdec_IMAGE_1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 345913
+ },
+ {
+  "tag": "tdec_IMAGE_1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 337710
+ },
+ {
+  "tag": "tdec_IMAGE_1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 371409
+ },
+ {
+  "tag": "tdec_IMAGE_1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 229526
+ },
+ {
+  "tag": "tdec_IMAGE_1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 329741
+ },
+ {
+  "tag": "tdec_IMAGE_1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 419969
+ },
+ {
+  "tag": "tdec_IMAGE_1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 573125
+ },
+ {
+  "tag": "tdec_IMAGE_1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 436395
+ },
+ {
+  "tag": "tdec_IMAGE_1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 255641
+ },
+ {
+  "tag": "tdec_IMAGE_2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 501806
+ },
+ {
+  "tag": "tdec_IMAGE_2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 408622
+ },
+ {
+  "tag": "tdec_IMAGE_2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 49310
+ },
+ {
+  "tag": "tdec_TEXT_1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 485163
+ },
+ {
+  "tag": "tdec_TEXT_1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 516532
+ },
+ {
+  "tag": "tdec_TEXT_1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 457478
+ },
+ {
+  "tag": "tdec_TEXT_1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 455499
+ },
+ {
+  "tag": "tdec_TEXT_1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 174803
+ },
+ {
+  "tag": "tdec_TEXT_1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 164346
+ },
+ {
+  "tag": "tdec_TEXT_1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 152786
+ },
+ {
+  "tag": "tdec_TEXT_1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 151496
+ },
+ {
+  "tag": "tdec_TEXT_1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 165694
+ },
+ {
+  "tag": "tdec_TEXT_1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 128334
+ },
+ {
+  "tag": "tdec_TEXT_2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 233839
+ },
+ {
+  "tag": "tdec_TEXT_2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 319671
+ },
+ {
+  "tag": "tdec_TEXT_2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ATEXT&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 31879
+ },
+ {
+  "tag": "tdec_SOUND_1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 2639
+ },
+ {
+  "tag": "tdec_SOUND_1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 1227
+ },
+ {
+  "tag": "tdec_SOUND_1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 1683
+ },
+ {
+  "tag": "tdec_SOUND_1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 3100
+ },
+ {
+  "tag": "tdec_SOUND_1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 1573
+ },
+ {
+  "tag": "tdec_SOUND_1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 36281
+ },
+ {
+  "tag": "tdec_SOUND_1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 31644
+ },
+ {
+  "tag": "tdec_SOUND_1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 13847
+ },
+ {
+  "tag": "tdec_SOUND_1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 12157
+ },
+ {
+  "tag": "tdec_SOUND_1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 25188
+ },
+ {
+  "tag": "tdec_SOUND_2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 20943
+ },
+ {
+  "tag": "tdec_SOUND_2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 7861
+ },
+ {
+  "tag": "tdec_SOUND_2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 111
+ },
+ {
+  "tag": "tdec_VIDEO_1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 226
+ },
+ {
+  "tag": "tdec_VIDEO_1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 2538
+ },
+ {
+  "tag": "tdec_VIDEO_1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 1164
+ },
+ {
+  "tag": "tdec_VIDEO_1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 3560
+ },
+ {
+  "tag": "tdec_VIDEO_1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 6503
+ },
+ {
+  "tag": "tdec_VIDEO_1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 17817
+ },
+ {
+  "tag": "tdec_VIDEO_1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 21195
+ },
+ {
+  "tag": "tdec_VIDEO_1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 13389
+ },
+ {
+  "tag": "tdec_VIDEO_1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 8488
+ },
+ {
+  "tag": "tdec_VIDEO_1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 7911
+ },
+ {
+  "tag": "tdec_VIDEO_2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 17594
+ },
+ {
+  "tag": "tdec_VIDEO_2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 96614
+ },
+ {
+  "tag": "tdec_VIDEO_2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 2789
+ },
+ {
+  "tag": "tdec_3D_1900",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B1900%20TO%201909%5D",
+  "total": 100
+ },
+ {
+  "tag": "tdec_3D_1910",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B1910%20TO%201919%5D",
+  "total": 61
+ },
+ {
+  "tag": "tdec_3D_1920",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B1920%20TO%201929%5D",
+  "total": 52
+ },
+ {
+  "tag": "tdec_3D_1930",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B1930%20TO%201939%5D",
+  "total": 38
+ },
+ {
+  "tag": "tdec_3D_1940",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B1940%20TO%201949%5D",
+  "total": 31
+ },
+ {
+  "tag": "tdec_3D_1950",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B1950%20TO%201959%5D",
+  "total": 77
+ },
+ {
+  "tag": "tdec_3D_1960",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B1960%20TO%201969%5D",
+  "total": 53
+ },
+ {
+  "tag": "tdec_3D_1970",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B1970%20TO%201979%5D",
+  "total": 33
+ },
+ {
+  "tag": "tdec_3D_1980",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B1980%20TO%201989%5D",
+  "total": 20
+ },
+ {
+  "tag": "tdec_3D_1990",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B1990%20TO%201999%5D",
+  "total": 24
+ },
+ {
+  "tag": "tdec_3D_2000",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B2000%20TO%202009%5D",
+  "total": 163
+ },
+ {
+  "tag": "tdec_3D_2010",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B2010%20TO%202019%5D",
+  "total": 1126
+ },
+ {
+  "tag": "tdec_3D_2020",
+  "query": "wskey=api2demo&rows=0&profile=facets&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B2020%20TO%202029%5D",
+  "total": 1982
+ }
+]

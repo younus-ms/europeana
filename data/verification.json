@@ -1,0 +1,448 @@
+{
+ "checked_utc": "2026-12-26 18:24 UTC",
+ "total": 63,
+ "matched": 63,
+ "results": [
+  {
+   "label": "Total records (overview KPI)",
+   "api": 63615380.0,
+   "app": 63615380.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A"
+  },
+  {
+   "label": "Egypt place records (compare table)",
+   "api": 119481.0,
+   "app": 119481.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3AEgypt"
+  },
+  {
+   "label": "Greece place records (compare table)",
+   "api": 408278.0,
+   "app": 408278.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3AGreece"
+  },
+  {
+   "label": "Morocco place records (compare table)",
+   "api": 32563.0,
+   "app": 32563.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3AMorocco"
+  },
+  {
+   "label": "Tunisia place records (compare table)",
+   "api": 14124.0,
+   "app": 14124.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3ATunisia"
+  },
+  {
+   "label": "Saudi Arabia place records (compare table)",
+   "api": 11584.0,
+   "app": 11584.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3A%22Saudi%20Arabia%22"
+  },
+  {
+   "label": "Jordan place records (compare table)",
+   "api": 9221.0,
+   "app": 9221.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3AJordan"
+  },
+  {
+   "label": "Netherlands records (overview table)",
+   "api": 10151575.0,
+   "app": 10151575.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22Netherlands%22"
+  },
+  {
+   "label": "Germany records (overview table)",
+   "api": 8946641.0,
+   "app": 8946641.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22Germany%22"
+  },
+  {
+   "label": "Spain records (overview table)",
+   "api": 6634834.0,
+   "app": 6634834.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22Spain%22"
+  },
+  {
+   "label": "Sweden records (overview table)",
+   "api": 6109234.0,
+   "app": 6109234.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22Sweden%22"
+  },
+  {
+   "label": "United Kingdom records (overview table)",
+   "api": 5660269.0,
+   "app": 5660269.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22United%20Kingdom%22"
+  },
+  {
+   "label": "France records (overview table)",
+   "api": 4724898.0,
+   "app": 4724898.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22France%22"
+  },
+  {
+   "label": "Poland records (overview table)",
+   "api": 3783073.0,
+   "app": 3783073.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22Poland%22"
+  },
+  {
+   "label": "Belgium records (overview table)",
+   "api": 2353172.0,
+   "app": 2353172.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22Belgium%22"
+  },
+  {
+   "label": "Austria records (overview table)",
+   "api": 2253724.0,
+   "app": 2253724.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22Austria%22"
+  },
+  {
+   "label": "Italy records (overview table)",
+   "api": 1886011.0,
+   "app": 1886011.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22Italy%22"
+  },
+  {
+   "label": "IMAGE records (analysis 7)",
+   "api": 37099042.0,
+   "app": 37099042.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3AIMAGE"
+  },
+  {
+   "label": "TEXT records (analysis 7)",
+   "api": 24868836.0,
+   "app": 24868836.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3ATEXT"
+  },
+  {
+   "label": "SOUND records (analysis 7)",
+   "api": 1244629.0,
+   "app": 1244629.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3ASOUND"
+  },
+  {
+   "label": "VIDEO records (analysis 7)",
+   "api": 389169.0,
+   "app": 389169.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3AVIDEO"
+  },
+  {
+   "label": "3D records (analysis 7)",
+   "api": 13704.0,
+   "app": 13704.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3A3D"
+  },
+  {
+   "label": "Catalogue 1800-1809 (series table)",
+   "api": 184569.0,
+   "app": 184569.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=YEAR%3A%5B1800%20TO%201809%5D"
+  },
+  {
+   "label": "Catalogue 1850-1859 (series table)",
+   "api": 451107.0,
+   "app": 451107.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=YEAR%3A%5B1850%20TO%201859%5D"
+  },
+  {
+   "label": "Catalogue 1900-1909 (series table)",
+   "api": 733483.0,
+   "app": 733483.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=YEAR%3A%5B1900%20TO%201909%5D"
+  },
+  {
+   "label": "Catalogue 1930-1939 (series table)",
+   "api": 833606.0,
+   "app": 833606.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=YEAR%3A%5B1930%20TO%201939%5D"
+  },
+  {
+   "label": "Catalogue 1960-1969 (series table)",
+   "api": 625647.0,
+   "app": 625647.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=YEAR%3A%5B1960%20TO%201969%5D"
+  },
+  {
+   "label": "Catalogue 1990-1999 (series table)",
+   "api": 417098.0,
+   "app": 417098.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=YEAR%3A%5B1990%20TO%201999%5D"
+  },
+  {
+   "label": "Catalogue 2000-2009 (series table)",
+   "api": 774345.0,
+   "app": 774345.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=YEAR%3A%5B2000%20TO%202009%5D"
+  },
+  {
+   "label": "Catalogue 2010-2019 (series table)",
+   "api": 833894.0,
+   "app": 833894.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=YEAR%3A%5B2010%20TO%202019%5D"
+  },
+  {
+   "label": "France 1900-1909 (series table)",
+   "api": 68103.0,
+   "app": 68103.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B1900%20TO%201909%5D"
+  },
+  {
+   "label": "France 1950-1959 (series table)",
+   "api": 40242.0,
+   "app": 40242.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B1950%20TO%201959%5D"
+  },
+  {
+   "label": "France 2000-2009 (series table)",
+   "api": 8176.0,
+   "app": 8176.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22France%22&qf=YEAR%3A%5B2000%20TO%202009%5D"
+  },
+  {
+   "label": "Egypt 1900-1909 (series table)",
+   "api": 312.0,
+   "app": 312.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3AEgypt&qf=YEAR%3A%5B1900%20TO%201909%5D"
+  },
+  {
+   "label": "Egypt 1950-1959 (series table)",
+   "api": 276.0,
+   "app": 276.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3AEgypt&qf=YEAR%3A%5B1950%20TO%201959%5D"
+  },
+  {
+   "label": "Egypt 2000-2009 (series table)",
+   "api": 154.0,
+   "app": 154.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3AEgypt&qf=YEAR%3A%5B2000%20TO%202009%5D"
+  },
+  {
+   "label": "France open records (analysis 62 table)",
+   "api": 535129.0,
+   "app": 535129.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&profile=facets&facet=REUSABILITY&query=%2A&qf=COUNTRY%3A%22France%22"
+  },
+  {
+   "label": "Poland records (analysis 57 table)",
+   "api": 3783073.0,
+   "app": 3783073.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22Poland%22"
+  },
+  {
+   "label": "Sweden top-aggregator records (analysis 60 table)",
+   "api": 5366219.0,
+   "app": 5366219.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22Sweden%22&qf=PROVIDER%3A%22Swedish%20Open%20Cultural%20Heritage%22"
+  },
+  {
+   "label": "Bulgaria records (analysis 69 table)",
+   "api": 201623.0,
+   "app": 201623.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=COUNTRY%3A%22Bulgaria%22"
+  },
+  {
+   "label": "Video open records (analysis 70 table)",
+   "api": 12977.0,
+   "app": 12977.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&profile=facets&facet=REUSABILITY&query=%2A&qf=TYPE%3AVIDEO"
+  },
+  {
+   "label": "Sound open records (analysis 70 table)",
+   "api": 44365.0,
+   "app": 44365.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&profile=facets&facet=REUSABILITY&query=%2A&qf=TYPE%3ASOUND"
+  },
+  {
+   "label": "Video records with a file (analysis 71 table)",
+   "api": 172929.0,
+   "app": 172929.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3AVIDEO&qf=MEDIA%3Atrue"
+  },
+  {
+   "label": "Text records with a file (analysis 71 table)",
+   "api": 18929043.0,
+   "app": 18929043.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3ATEXT&qf=MEDIA%3Atrue"
+  },
+  {
+   "label": "In Copyright records (analysis 73 table)",
+   "api": 11605101.0,
+   "app": 11605101.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=RIGHTS%3A%22http%3A%2F%2Frightsstatements.org%2Fvocab%2FInC%2F1.0%2F%22"
+  },
+  {
+   "label": "Public Domain Mark records (analysis 73 table)",
+   "api": 11031748.0,
+   "app": 11031748.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=RIGHTS%3A%22http%3A%2F%2Fcreativecommons.org%2Fpublicdomain%2Fmark%2F1.0%2F%22"
+  },
+  {
+   "label": "English records (analysis 78 table)",
+   "api": 11933486.0,
+   "app": 11933486.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=LANGUAGE%3Aen"
+  },
+  {
+   "label": "Egypt records described in English (analysis 82 table)",
+   "api": 38012.0,
+   "app": 38012.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3AEgypt&qf=LANGUAGE%3Aen"
+  },
+  {
+   "label": "3D records in the 2020s (analysis 87 table)",
+   "api": 1982.0,
+   "app": 1982.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B2020%20TO%202029%5D"
+  },
+  {
+   "label": "Video records in the 2010s (analysis 88 table)",
+   "api": 96614.0,
+   "app": 96614.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3AVIDEO&qf=YEAR%3A%5B2010%20TO%202019%5D"
+  },
+  {
+   "label": "Sound records in the 1950s (analysis 89 table)",
+   "api": 36281.0,
+   "app": 36281.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3ASOUND&qf=YEAR%3A%5B1950%20TO%201959%5D"
+  },
+  {
+   "label": "3D records in the 2000s (analysis 95 figure)",
+   "api": 163.0,
+   "app": 163.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B2000%20TO%202009%5D"
+  },
+  {
+   "label": "3D records in the 2010s (analysis 95 figure)",
+   "api": 1126.0,
+   "app": 1126.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3A3D&qf=YEAR%3A%5B2010%20TO%202019%5D"
+  },
+  {
+   "label": "Image records in the 2010s (analysis 97 figure)",
+   "api": 408622.0,
+   "app": 408622.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3AIMAGE&qf=YEAR%3A%5B2010%20TO%202019%5D"
+  },
+  {
+   "label": "All video (analysis 92 figure)",
+   "api": 389169.0,
+   "app": 389169.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A&qf=TYPE%3AVIDEO"
+  },
+  {
+   "label": "Egypt open records (analysis 99 figure)",
+   "api": 89226.0,
+   "app": 89226.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&profile=facets&facet=REUSABILITY&query=where%3AEgypt"
+  },
+  {
+   "label": "Royal Botanic Garden Edinburgh Egypt records (analysis 100 table)",
+   "api": 26462.0,
+   "app": 26462.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3AEgypt&qf=DATA_PROVIDER%3A%22Royal%20Botanic%20Garden%20Edinburgh%22"
+  },
+  {
+   "label": "Egypt title records (analysis 102 table)",
+   "api": 22641.0,
+   "app": 22641.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=title%3AEgypt"
+  },
+  {
+   "label": "Cairo place records (analysis 103 figure)",
+   "api": 7761.0,
+   "app": 7761.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3ACairo"
+  },
+  {
+   "label": "Alexandria place records (analysis 103 figure)",
+   "api": 4562.0,
+   "app": 4562.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3AAlexandria"
+  },
+  {
+   "label": "Ancient Egypt place records (analysis 104 figure)",
+   "api": 1190.0,
+   "app": 1190.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3A%22Ancient%20Egypt%22"
+  },
+  {
+   "label": "Tunisia place records (analysis 105 table)",
+   "api": 14124.0,
+   "app": 14124.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=where%3ATunisia"
+  },
+  {
+   "label": "Records per percentage point (analysis 98 figure)",
+   "api": 636153.8,
+   "app": 636154.0,
+   "match": true,
+   "url": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&rows=0&query=%2A"
+  }
+ ]
+}
